@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Your 1-On-1 Session Is Booked | Legacy Wealth Blueprint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+/* ===== RESET + BASE ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1a1a1a;
+  background: #ffffff;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* ===== VARIABLES ===== */
+:root {
+  --black: #1a1a1a;
+  --white: #ffffff;
+  --off-white: #fafafa;
+  --cream: #f5f1e8;
+  --gold: #d4af37;
+  --gold-dark: #b8941f;
+  --gold-light: #ecd58c;
+  --gold-tint: rgba(212, 175, 55, 0.08);
+  --text: #1a1a1a;
+  --text-muted: #6b6b6b;
+  --border: #e8e8e8;
+  --border-dark: rgba(255,255,255,0.12);
+  --max-width: 1100px;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  color: var(--black);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+h1 { font-size: clamp(1.85rem, 5vw, 3.25rem); font-weight: 900; letter-spacing: -0.03em; }
+h2 { font-size: clamp(1.75rem, 3.8vw, 2.5rem); font-weight: 800; }
+h3 { font-size: clamp(1.25rem, 2.6vw, 1.6rem); font-weight: 800; }
+h4 { font-size: 1.1rem; font-weight: 700; }
+p { font-size: 1.0625rem; color: var(--text); }
+@media (min-width: 768px) { p { font-size: 1.125rem; } }
+strong { font-weight: 700; }
+em { font-style: italic; }
+
+/* ===== UTILITY ===== */
+.container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+.eyebrow {
+  display: inline-block;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+.text-center { text-align: center; }
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 72px 0;
+}
+@media (min-width: 768px) { section { padding: 96px 0; } }
+section.cream { background: var(--cream); }
+section.black { background: var(--black); color: var(--white); }
+section.black h1, section.black h2, section.black h3, section.black p {
+  color: var(--white);
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  padding-top: 56px;
+  padding-bottom: 24px;
+}
+.hero-logo {
+  width: 220px;
+  margin: 0 auto 56px;
+  display: block;
+}
+.hero-logo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.hero h1 { margin-bottom: 24px; }
+.hero-sub {
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--text-muted);
+  font-size: 1.125rem;
+}
+@media (min-width: 768px) {
+  .hero-sub { font-size: 1.25rem; }
+}
+
+/* ===== STEP HEADER ===== */
+.step-label {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+section h2 { margin-bottom: 32px; }
+
+/* ===== VIDEO PLACEHOLDER ===== */
+.video-placeholder {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #2a2a2a 0%, #0a0a0a 100%);
+  border-radius: 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+  border: 1px solid rgba(212,175,55,0.15);
+}
+.video-placeholder::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(212,175,55,0.08) 0%, transparent 60%);
+}
+.video-placeholder .play-icon {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 8px 32px rgba(212,175,55,0.35);
+  transition: transform 0.2s;
+}
+.video-placeholder:hover .play-icon { transform: scale(1.05); }
+.video-placeholder .play-icon::before {
+  content: '';
+  width: 0; height: 0;
+  border-left: 22px solid var(--black);
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid transparent;
+  margin-left: 6px;
+}
+.video-placeholder .placeholder-label {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  z-index: 1;
+}
+
+/* ===== CONFIRM CARD (Step 2) ===== */
+.confirm-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 32px;
+  margin-top: 32px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+}
+.confirm-card p { margin-bottom: 14px; }
+.confirm-card p:last-child { margin-bottom: 0; }
+.reply-key {
+  display: inline-block;
+  padding: 3px 12px;
+  background: var(--gold);
+  color: var(--black);
+  font-weight: 700;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+/* ===== OFFER OVERVIEW ===== */
+.offer-overview { text-align: center; }
+.offer-overview .lead {
+  max-width: 640px;
+  margin: 0 auto 16px;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+@media (min-width: 768px) {
+  .offer-overview .lead { font-size: 1.15rem; line-height: 1.55; }
+}
+.offer-overview .lead.lead-em {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+@media (min-width: 768px) {
+  .offer-overview .lead.lead-em { font-size: 1.05rem; }
+}
+.offer-overview h2 {
+  max-width: 800px;
+  margin: 0 auto 24px;
+}
+.offer-bullets {
+  list-style: none;
+  max-width: 600px;
+  margin: 40px auto 0;
+  text-align: left;
+}
+.offer-bullets li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 1.0625rem;
+  font-weight: 500;
+}
+.offer-bullets li:last-child { border-bottom: none; }
+.offer-bullets li::before {
+  content: '✓';
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  background: var(--gold);
+  color: var(--black);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* ===== GUARANTEES (Black section) ===== */
+.guarantees-section { text-align: center; }
+.guarantees-section h2 { margin-bottom: 16px; }
+.guarantees-section .intro {
+  max-width: 700px;
+  margin: 0 auto 56px;
+  color: rgba(255,255,255,0.8);
+  font-size: 1.125rem;
+}
+.guarantee-list {
+  display: grid;
+  gap: 32px;
+  margin-top: 40px;
+}
+@media (min-width: 768px) {
+  .guarantee-list { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+}
+.guarantee {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(212,175,55,0.25);
+  border-radius: 12px;
+  padding: 40px 28px 32px;
+  position: relative;
+  text-align: left;
+}
+.guarantee-number {
+  position: absolute;
+  top: -24px;
+  left: 28px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  box-shadow: 0 4px 16px rgba(212,175,55,0.3);
+}
+.guarantee h3 {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+}
+.guarantee p {
+  color: rgba(255,255,255,0.85);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* ===== FAQ GRID (video tiles) ===== */
+.faq-grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 40px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 640px) {
+  .faq-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.faq-tile {
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, #2a2a2a 0%, #0a0a0a 100%);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid rgba(212,175,55,0.15);
+}
+.faq-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+}
+.faq-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(212,175,55,0.12) 0%, transparent 50%);
+}
+.faq-tile-q {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: var(--white);
+  font-weight: 800;
+  position: relative;
+  z-index: 1;
+  line-height: 1.25;
+  max-width: 82%;
+}
+.faq-tile-play {
+  align-self: flex-end;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+.faq-tile-play::before {
+  content: '';
+  width: 0; height: 0;
+  border-left: 14px solid var(--black);
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  margin-left: 3px;
+}
+
+/* ===== FAQ ACCORDION ===== */
+.faq-accordion-wrap {
+  margin-top: 80px;
+}
+.faq-accordion-wrap h3 {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.faq-accordion {
+  max-width: 820px;
+  margin: 0 auto;
+  border-top: 1px solid var(--border);
+}
+.faq-accordion details {
+  border-bottom: 1px solid var(--border);
+}
+.faq-accordion summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 26px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--black);
+  transition: color 0.15s;
+  line-height: 1.3;
+}
+.faq-accordion summary:hover { color: var(--gold-dark); }
+.faq-accordion summary::-webkit-details-marker { display: none; }
+.faq-accordion summary::after {
+  content: '+';
+  color: var(--gold);
+  font-size: 1.75rem;
+  font-weight: 300;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+.faq-accordion details[open] summary::after { content: '−'; }
+.faq-accordion .faq-body { padding: 4px 0 28px 0; }
+.faq-accordion .faq-body p { margin-bottom: 14px; font-size: 1.0625rem; }
+.faq-accordion .faq-body p:last-child { margin-bottom: 0; }
+.faq-accordion .faq-body ul {
+  margin: 12px 0 16px 0;
+  padding-left: 0;
+  list-style: none;
+}
+.faq-accordion .faq-body ul li {
+  padding: 6px 0 6px 24px;
+  position: relative;
+  font-size: 1.0625rem;
+}
+.faq-accordion .faq-body ul li::before {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 16px;
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+.faq-accordion .faq-body ol {
+  margin: 12px 0 16px 24px;
+  font-size: 1.0625rem;
+}
+.faq-accordion .faq-body ol li { padding: 4px 0; }
+.faq-accordion .faq-body strong { font-weight: 700; }
+
+/* ===== CALENDAR INVITE IMAGE ===== */
+.calendar-invite {
+  max-width: 760px;
+  margin: 40px auto 0;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.14);
+  background: var(--white);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.calendar-invite img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== INSTRUCTION CHECKLIST ===== */
+.checklist {
+  list-style: none;
+  max-width: 720px;
+  margin: 40px auto 0;
+}
+.checklist li {
+  padding: 18px 0 18px 44px;
+  position: relative;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+.checklist li:last-child { border-bottom: none; }
+.checklist li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 22px;
+  width: 24px;
+  height: 24px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+.checklist li::after {
+  content: '✓';
+  position: absolute;
+  left: 6px;
+  top: 19px;
+  color: var(--black);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* ===== TESTIMONIALS - VIDEO TIER ===== */
+.testimonials .container { max-width: 1200px; }
+.testimonials h2 { text-align: center; margin-bottom: 16px; }
+.testimonials-subline {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 1.125rem;
+  max-width: 600px;
+  margin: 0 auto 56px;
+}
+.testimonials-video-grid {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .testimonials-video-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.video-tile {
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+.video-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.1);
+}
+.vt-thumb {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #2a2a2a 0%, #0a0a0a 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.vt-thumb::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(212,175,55,0.08) 0%, transparent 60%);
+}
+.vt-play {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+.vt-play::before {
+  content: '';
+  width: 0; height: 0;
+  border-left: 16px solid var(--black);
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  margin-left: 4px;
+}
+.vt-placeholder-label {
+  position: absolute;
+  bottom: 8px;
+  left: 12px;
+  color: rgba(255,255,255,0.55);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  z-index: 1;
+}
+.vt-thumb iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  z-index: 2;
+}
+.vt-info { padding: 20px 22px 24px; }
+.vt-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+.vt-role {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+.vt-quote {
+  font-size: 0.95rem;
+  color: var(--text);
+  line-height: 1.5;
+  font-style: italic;
+}
+
+/* ===== IMAGE WALL (Grid w/ captions on top) ===== */
+.image-wall-band {
+  background: #ecf1f5;
+  padding: 64px 0 80px;
+  margin-top: 72px;
+}
+@media (min-width: 768px) {
+  .image-wall-band { padding: 80px 0 96px; }
+}
+.image-wall-band h3 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-style: italic;
+  color: var(--black);
+}
+.image-wall-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 640px) {
+  .image-wall-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+  .image-wall-grid { grid-template-columns: repeat(3, 1fr); gap: 28px; }
+}
+.iw-tile {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 26px 24px 24px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.iw-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+.iw-caption-top {
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.4;
+  margin-bottom: 22px;
+  letter-spacing: -0.005em;
+}
+@media (min-width: 1024px) {
+  .iw-caption-top { font-size: 1.0625rem; min-height: 76px; }
+}
+.iw-stat {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--black);
+}
+.iw-image-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+.iw-image-wrap img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+}
+.iw-image-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, #f5f1e8 0%, #ecd58c 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-dark);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background: var(--black);
+  color: var(--white);
+  text-align: center;
+  padding: 64px 24px;
+}
+.site-footer h3 {
+  color: var(--white);
+  font-style: italic;
+  margin-bottom: 16px;
+}
+.site-footer p {
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+}
+.site-footer .footer-meta {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ===== STAT CALLOUT ===== */
+.stat-callout {
+  background: var(--cream);
+  border-left: 4px solid var(--gold);
+  padding: 28px 32px;
+  margin: 56px auto 0;
+  max-width: 760px;
+  border-radius: 0 8px 8px 0;
+}
+.stat-callout p {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--black);
+  line-height: 1.4;
+  margin: 0;
+}
+.stat-callout .stat-num {
+  color: var(--gold-dark);
+  font-weight: 700;
+  font-style: normal;
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="container">
+    <div class="hero-logo"><img src="IMAGES/logo.webp" alt="The Legacy Investing Show" /></div>
+    <h1>Your 1-On-1 Session Is Booked.</h1>
+    <p class="hero-sub">Complete the 3 steps below to lock in your slot. Unconfirmed bookings get released.</p>
+  </div>
+</header>
+
+<!-- ===== STEP 1: WATCH VIDEO ===== -->
+<section>
+  <div class="container">
+    <span class="step-label">Step 01</span>
+    <h2>Watch This Video Below Before The Call.</h2>
+    <div class="video-placeholder">
+      <div class="play-icon"></div>
+      <div class="placeholder-label">[ Confirmation Video — ~4–5 min ]</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STEP 2: CONFIRM YOUR CALL ===== -->
+<section class="cream">
+  <div class="container">
+    <span class="step-label">Step 02</span>
+    <h2>Confirm Your Call.</h2>
+    <div class="confirm-card">
+      <p>Search your inbox for <strong>"Invitation"</strong>. Click <strong>"Add to calendar"</strong> and select <strong>"Yes"</strong>.</p>
+      <p>Reply to the booking email with <span class="reply-key">Yes</span> so my team knows you're locked in.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FULL OVERVIEW ===== -->
+<section>
+  <div class="container offer-overview">
+    <h2>Full Overview Of Our Offer And How Everything Works.</h2>
+    <p class="lead">The same financial system I used to go from $0 to over $15 million. Members are using it right now to stop the silent leaks in their taxes, debt, and investments, and to build the kind of wealth that compounds quietly in the background.</p>
+    <p class="lead lead-em"><em>One framework that connects your tax plays, debt fixes, funding access, and long-term wealth strategy. A team behind every member.</em></p>
+    <div class="video-placeholder" style="margin-top: 48px;">
+      <div class="play-icon"></div>
+      <div class="placeholder-label">[ Overview Video / Pre-Call Asset ]</div>
+    </div>
+    <ul class="offer-bullets">
+      <li>Save $15K+ a year in taxes with strategies the IRS doesn't advertise</li>
+      <li>Cut $20K+ in bad debt and interest without eating ramen every meal</li>
+      <li>Add $50K+ in investments without quitting your job</li>
+      <li>Access $50K–$100K in 0% interest funding without risking personal credit</li>
+      <li>Lock in lifetime protection with trusts, LLCs, and estate planning</li>
+    </ul>
+    <div class="stat-callout">
+      <p><span class="stat-num">$100K+</span> sitting inside your current income. <span class="stat-num">$12,775</span> the average person overpays the IRS every year. <span class="stat-num">$15M</span> portfolio I built using the same playbook.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3 GUARANTEES (Black) ===== -->
+<section class="black">
+  <div class="container guarantees-section">
+    <h2>What We Guarantee.</h2>
+    <p class="intro">So we have three guarantees that sit between you and me the day you enroll, and each one takes a specific kind of risk off your shoulders.</p>
+    <div class="guarantee-list">
+      <div class="guarantee">
+        <div class="guarantee-number">1</div>
+        <h3>Results</h3>
+        <p>If you show up, go through the material, do the work with our team, and don't see measurable financial upside, we refund you in full. You don't carry the risk on this. We do.</p>
+      </div>
+      <div class="guarantee">
+        <div class="guarantee-number">2</div>
+        <h3>Family Coverage</h3>
+        <p>When you enroll, your spouse or family member gets a full second membership at no extra cost. Same lessons, same live calls, same community access. You go through this as a household.</p>
+      </div>
+      <div class="guarantee">
+        <div class="guarantee-number">3</div>
+        <h3>Direct Access</h3>
+        <p>You don't figure this out alone. Tax advisor Zoom sessions inside the community, live Q&amp;A, and direct access to the team handling your tax, debt, credit, and entity setup alongside you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STEP 3: FAQS ===== -->
+<section>
+  <div class="container">
+    <span class="step-label">Step 03</span>
+    <h2>Most Common Questions.</h2>
+
+    <!-- Video tiles -->
+    <div class="faq-grid">
+      <div class="faq-tile"><div class="faq-tile-q">I don't have time to do this right now.</div><div class="faq-tile-play"></div></div>
+      <div class="faq-tile"><div class="faq-tile-q">Can I still join if I don't own a business yet?</div><div class="faq-tile-play"></div></div>
+      <div class="faq-tile"><div class="faq-tile-q">What if my partner/spouse isn't on board yet?</div><div class="faq-tile-play"></div></div>
+      <div class="faq-tile"><div class="faq-tile-q">How do I know if this is financially worth it for me?</div><div class="faq-tile-play"></div></div>
+      <div class="faq-tile"><div class="faq-tile-q">What if I'm not good at any of this finance stuff?</div><div class="faq-tile-play"></div></div>
+      <div class="faq-tile"><div class="faq-tile-q">How do I know if this is for me?</div><div class="faq-tile-play"></div></div>
+      <div class="faq-tile"><div class="faq-tile-q">How is this better than just watching YouTube videos or reading finance books?</div><div class="faq-tile-play"></div></div>
+      <div class="faq-tile"><div class="faq-tile-q">Can I do this later?</div><div class="faq-tile-play"></div></div>
+    </div>
+
+    <!-- Text accordion -->
+    <div class="faq-accordion-wrap">
+      <h3>If videos aren't your thing, read the answers below.</h3>
+      <div class="faq-accordion">
+
+        <details>
+          <summary>I don't have time to do this right now.</summary>
+          <div class="faq-body">
+            <p>This program was built <em>for</em> busy people. People with jobs, kids, responsibilities.</p>
+            <p>The lessons are straight to the point. You don't have to sit through 100 hours of fluff to get value. And it's not like you have to go through the entire thing from start to finish either.</p>
+            <p><strong>If you're struggling with debt?</strong> Go straight to the debt fixes.<br>
+            <strong>Maybe you're confused about taxes?</strong> Go straight to the tax playbooks.<br>
+            <strong>If your credit is a mess?</strong> Pull up the credit modules.</p>
+            <p>You solve the problem that matters to you right now. Once you know the strategies and what you need to do, you need just <strong>1–2 hours a month to implement it.</strong> Not a week. A month. And even that's spread out, quick check-ins, small changes, a few moves.</p>
+            <p>I also put together a set of tools designed to give you <strong>quick wins right out of the gate:</strong></p>
+            <ul>
+              <li><strong>Do This First: Red Flags Checklist.</strong> Spot the stuff that quietly bleeds $200–$400/month (high-interest debt, funding blockers tied to credit, missed tax write-offs, expense leaks).</li>
+              <li><strong>Anti-Inflation Investing Pack.</strong> Where to allocate cash so it grows while still staying liquid, what to avoid, and how to structure your portfolio based on real-life needs.</li>
+              <li><strong>Credit CPR.</strong> Simple steps to clean up old issues, which cards/accounts to open and when, and how to use credit for leverage. One fix could bump your score 50–100 points and unlock $10K–$50K in funding instantly.</li>
+            </ul>
+            <p>If you can't spend 1–2 hours a month managing your money, someone else will. The banks. The IRS. Wall Street. They're happy to handle it for you. Just not in your favor.</p>
+            <p>If you've got time to binge Netflix, scroll Twitter, or talk about how much your boss sucks, you've got time for this. It's about how badly you want to build wealth before it becomes too late.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Can I still join if I don't own a business yet?</summary>
+          <div class="faq-body">
+            <p>You don't need a business to start building wealth like the wealthy do. In fact, many of the biggest wins come <em>before</em> someone ever launches a business.</p>
+            <p>Here's what that looks like in real numbers:</p>
+            <ul>
+              <li>Just by maxing out your 401(k) or Solo 401(k), you could save <strong>$4,004 a year</strong> in taxes</li>
+              <li>IRA contributions (even with a basic W-2 job) can save another <strong>$1,540</strong></li>
+              <li>Using an HSA properly adds <strong>$913 in triple-tax savings</strong></li>
+              <li>Short-term rental loopholes? That's <strong>$1,800 more</strong>, without needing a full-time rental business</li>
+            </ul>
+            <p>That's over $8,000 in annual tax savings using strategies available to <em>non-business owners</em>. And we're not even talking about real estate, trusts, or cost segregation yet.</p>
+            <p>The truth is, most people don't need a business to start saving and growing like the wealthy. They just need someone to walk them through how the tax code actually works, and how to use it to their advantage.</p>
+            <p>So whether you're W-2, freelancing, or just starting to think about entrepreneurship, this program meets you where you are and helps you stack wins faster.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>What if my partner/spouse isn't on board yet?</summary>
+          <div class="faq-body">
+            <p>Look, I'm not here to break up marriages. But I'll tell you this straight up: <strong>you don't have to do this alone.</strong></p>
+            <p>If you want your spouse on the same page, you can watch the training together. Just send me an email, and I'll send it over. Discuss with them how this fits your situation. Make a list of questions. And when you show up on the call, we'll walk through it all <strong>together.</strong></p>
+            <p>And if you decide to join, we <strong>include a second membership</strong> for your spouse or a family member. So you're not just explaining stuff to them. You can actually go through it <em>together</em>. Watch the lessons together. Join the live calls. Ask questions in the community. Everything.</p>
+            <p>But I'll also clarify that the second membership is completely optional. If your spouse is too busy to go through the program right now and you're the one who's gonna go through it, no problem at all. We just want you to know the second membership is there IF you want it.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>How do I know if this is financially worth it for me?</summary>
+          <div class="faq-body">
+            <p>Look, money shouldn't be what holds you back from changing your financial future. <strong>That's why we have creative deal structuring.</strong> We did this for you so that money doesn't become the excuse.</p>
+            <p>The real question is: <em>"Will this help me get closer to the financial life I want?"</em></p>
+            <p>Here's exactly where your money is slipping through the cracks (and how to stop it):</p>
+            <ul>
+              <li><strong>Cost Segregation:</strong> $9,625/yr in savings (accelerate depreciation on real estate)</li>
+              <li><strong>401(k) / Solo 401(k):</strong> $4,004/yr (max contributions to reduce taxable income)</li>
+              <li><strong>Short-Term Rental Loophole:</strong> $1,800/yr in deductions</li>
+              <li><strong>IRA Contributions:</strong> $1,540/yr (with backdoor Roth strategy)</li>
+              <li><strong>Health Savings Account:</strong> $913/yr (triple tax advantage)</li>
+              <li><strong>Total potential savings: $17,882/yr</strong></li>
+            </ul>
+            <p>This is just tax savings. Without changing your job or increasing your income. I'm not even talking about other things like debt and trusts.</p>
+            <p>Unless you plan on managing your money like the middle class for the rest of your life, you'll eventually need to get serious about saving on taxes, paying off debt, investing smarter, and accessing capital. You can either figure it out years from now, or start learning it now, while it can still compound.</p>
+            <p>Here's what the program can do:</p>
+            <ul>
+              <li>Save <strong>$15K+ in taxes</strong> with strategies the IRS doesn't advertise</li>
+              <li>Cut <strong>$20K+ in bad debt &amp; interest</strong> without eating ramen and canned tuna every meal</li>
+              <li>Add <strong>$50K+ in investments</strong> without quitting your job</li>
+              <li>Access <strong>$50K–$100K in 0% interest funding</strong> without risking personal credit</li>
+              <li>Lock in lifetime protection with <strong>trusts, LLCs, and estate planning</strong> that keeps your wealth in the family for generations</li>
+            </ul>
+            <p>So you can unlock over $100K in hidden wealth when you follow what's inside the program. I was doing a Zoom call inside our private community with our tax advisor and got a message in the chat where one of our members Nate said, <em>"Initial investments paying off already, thank you."</em> That was after one Zoom call.</p>
+            <p>As soon as you implement even a few things from the program, you'll start to see results: lower tax bills, more monthly cash flow, hidden funding you didn't know you had access to. In many cases, those wins alone can pay for the program.</p>
+            <p>But if you're unsure if this program is the right fit, that's what the call is for. <strong>Because the worst decision IS NOT saying no. It's doing nothing.</strong></p>
+            <p>And when you join, you're not the one taking the risk, we are. If you show up, go through the material, do the work, and don't see measurable financial upside, we will give you your money back. If you don't get the results after implementing what's inside, you don't pay.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>What if I'm not good at any of this finance stuff?</summary>
+          <div class="faq-body">
+            <p>If financial stuff makes your brain shut down, you're not broken. You're not the problem. The system is.</p>
+            <p>We've worked with people earning hundreds of thousands and they still felt completely lost. They didn't know what they were paying in taxes. They'd stare at a form and freeze.</p>
+            <p>The truth is, most financial systems are built to make you feel small, so you stay stuck, overwhelmed, and dependent on someone else to figure it out. Legacy Wealth Blueprint was built specifically for people who are smart, but tired of feeling stuck when it comes to money.</p>
+            <p>We break it down. Step by step. No jargon. It's not about how much you know. It's about finally having someone help you connect the dots and guide you through it.</p>
+            <p>You don't become financially confident <em>before</em> you start. You become confident <em>because</em> you start, and you finally see how it all fits together. No one was born knowing how to manage wealth. It's a learned skill. You just need the right teacher and the right roadmap.</p>
+            <p>So if you've ever thought, <em>"I'm not built for this,"</em> you're exactly who this program was built for.</p>
+            <p><strong>And if you're thinking, "What if I already have a financial advisor or CPA?"</strong></p>
+            <p>Most CPAs just file your taxes. They don't plan them. Let me ask you, has your advisor or CPA ever proactively told you how to legally cut your taxes, restructure your income, or access 0% interest funding? Exactly.</p>
+            <p>Most advisors just manage investments. They don't show you where you're leaking money in the first place. And budgeting platforms? They track your spending. They don't build wealth. You can budget every dollar and still pay six figures in taxes. You can buy a house and still be broke.</p>
+            <p>What you need is a framework that connects everything: your tax plays, your debt fixes, your access to funding, and your long-term wealth strategy. That's what Legacy Wealth Blueprint gives you, the full system your advisor or budgeting app isn't showing you.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>How do I know if this is for me?</summary>
+          <div class="faq-body">
+            <p>Most people never break out of the middle class trap because they don't even know what's possible.</p>
+            <p>Overpaying $10K+ in taxes sounds normal to them. They think 0% interest business credit is only for people who already have businesses. And when it comes to building wealth, all they know is saving, budgeting, and maybe buying some stocks.</p>
+            <p>And the worst part is: nobody around them knows either. They didn't grow up hearing about DSCR loans or IRC Section 162 or trust structures at the dinner table. No one pulled them aside and said, <em>"Here's how you build real wealth in the next 3–5 years."</em></p>
+            <p>So they do what everyone around them does, and that's how most people stay stuck in the middle class their whole life.</p>
+            <p>Meanwhile, the wealthy don't figure things out alone. They have advisors who've set up entities, trust structures, and credit plays for people worth tens of millions. And they get it done right the first time.</p>
+            <p>Following this same approach is how I was able to build from $0 to over $15 million. And that's exactly what I want to break for you. Because I didn't start with any of this either. When I was broke, nobody was calling me back.</p>
+            <p>This is the financial system that helped me break out of the middle class trap. So this program is for you if…</p>
+            <ul>
+              <li>You make more than your parents ever did but somehow, it feels like you're falling behind.</li>
+              <li>You followed every rule (work hard, save what you can) but you're still nowhere near financial freedom.</li>
+              <li>You don't want to get rich overnight because this is not about that. Instead, you want a plan that grows wealth quietly in the background.</li>
+              <li>You're earning more, but taxes, inflation, and bad structure are eating it alive.</li>
+              <li>You're not trying to build just for yourself. You want to build wealth that gets <em>bigger</em> with every generation, and finally break the cycle of passing down stress, not assets.</li>
+            </ul>
+            <p>If you're in that same spot, this is your shot to fix it for good.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>How is this better than just watching YouTube videos or reading finance books?</summary>
+          <div class="faq-body">
+            <p>If YouTube and books were enough, you would have already done it. But the problem is…</p>
+            <p><strong>1. YouTube and books don't give you a system.</strong> They throw tactics at you. One video says, "Open a Roth IRA." Another says, "Buy rentals." A book tells you to budget better. But none of them tell you <strong>what to do first</strong>, <strong>how it fits together</strong>, or <strong>what actually applies to your situation</strong>. That's what this program does. It's not a pile of scattered advice.</p>
+            <p><strong>2. Are you really going to do all that research yourself?</strong> You don't have the time to research tax codes, read financial disclosures, study credit systems, and figure out investing models, then test them and figure out what works. That's a full-time job. And the videos that you see on the internet, how do you know if the information is legit?</p>
+            <p><strong>3. YouTubers make money from the views they get.</strong> Most of them aren't financially free. They just package up content to get clicks. They don't care about your situation. They won't answer your questions. And they definitely won't stick around when it doesn't work out.</p>
+            <p>Inside this program, you get access to the same strategies I've used to become financially free at 28. Plus, you can ask questions. You can get feedback. You're not alone figuring this out.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Can I do this later?</summary>
+          <div class="faq-body">
+            <p>If you're thinking you wanna do this later because the timing is wrong, or this is not a priority, then listen up…</p>
+            <p>The reason you say that is because you don't understand the cost of doing this later. So instead of me sharing my opinion, let's run some numbers.</p>
+            <p><strong>The tax leak:</strong> For an average W-2 earner making $80K, the calculator says you're overpaying the IRS by <strong>$12,775 this year alone</strong>. Let that leak continue for ten years and you're talking about a $25,131 compounding loss, not even counting what you could've grown that money into. Realistically, you could be saving <strong>$23,162 a year</strong> just by knowing and applying the right tax strategies. All of this without increasing your income.</p>
+            <p><strong>Wall Street fees:</strong> On a $35K portfolio at a 1% expense ratio, Wall Street quietly skims off $500 every single year. Over 25 years, that adds up to <strong>$27,432 in direct fees</strong>. And that's only part of the damage. The real killer is the lost compounding.</p>
+            <p><strong>The procrastination penalty:</strong> If you start investing at 35, putting in $1,500 a month, you could build up $1.4 million by the time you're 60. But if you wait just 5 years and start at 40, you'd only have $889,000. Your Procrastination Penalty is <strong>$546,629</strong>. That's almost 40% of your future wealth. Every $1 not invested today costs you $6.1 in lost future wealth.</p>
+            <p><strong>Bad debt:</strong> A $10,000 credit card balance at 24% with just a $250 minimum turns into a slow bleed. You'd pay $2,329 in just the first year, money that does nothing for you. By the time you're done, you've shelled out $10,319 in interest alone, basically repaying your debt twice.</p>
+            <p>I built these tools to show you exactly what that silent drain looks like, in hard numbers. Because once you <em>see</em> how much money is slipping away, you'll never say "I'll do it later" again.</p>
+            <p>If you're saying, "I'll come back in a few months," what changes between now and then? Life won't slow down. If anything, the opportunity cost of waiting gets <em>bigger</em>. More taxes lost, more investment compounding missed, more time wasted in confusion.</p>
+            <p><strong>There's $100K+ sitting inside your current income.</strong> You don't need to double your income to add six figures to your net worth. You just need to stop leaking money through interest, overpaying taxes, and letting your savings sit idle. This is the financial system I wish someone handed me when I was earning well but still felt behind.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STEP 4: CONFIRM WITH ENROLLMENT TEAM ===== -->
+<section class="cream">
+  <div class="container">
+    <span class="step-label">Step 04</span>
+    <h2>Confirm Your Call With My Enrollment Team.</h2>
+    <p style="max-width: 720px;">You'll receive a calendar invite via email (Google, Apple, or Outlook). It will look just like the one shown below.</p>
+
+    <!-- Calendar invite (real Gmail screenshot) -->
+    <div class="calendar-invite">
+      <img src="IMAGES/lwb-calendar-invite.avif" alt="Calendar invite: Abhishek Mishra - Legacy Wealth Blueprint, Tue 17 Mar 2026" />
+    </div>
+
+    <ul class="checklist">
+      <li><strong>Accept the invite</strong> and add it to your calendar so you don't forget. Set a reminder 10 minutes before.</li>
+      <li><strong>Save the Zoom link</strong> in your email so you can access the call at the right time.</li>
+      <li>This call could be step #1 toward completely changing your finances. <strong>Reply "I'll be there!"</strong> to my email to lock it in.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== STEP 5: TESTIMONIALS ===== -->
+<section class="testimonials">
+  <div class="container">
+    <span class="step-label">Step 05</span>
+    <h2>Client Transformations.</h2>
+    <p class="testimonials-subline">Different starting points. Different lives. Same Legacy Wealth Blueprint.</p>
+
+    <!-- Video tier -->
+    <div class="testimonials-video-grid">
+
+      <div class="video-tile">
+        <div class="vt-thumb">
+          <div class="vt-play"></div>
+          <div class="vt-placeholder-label">[ Stephanie Dailey Testimonial ]</div>
+        </div>
+        <div class="vt-info">
+          <div class="vt-name">Stephanie Dailey</div>
+          <div class="vt-role">Software Engineer · Family of 7 · $300K+ Household W-2</div>
+          <div class="vt-quote">"Over $20K in deductions year one. Shrunk our financial-freedom timeline from 10 years to 7."</div>
+        </div>
+      </div>
+
+      <div class="video-tile">
+        <div class="vt-thumb">
+          <div class="vt-play"></div>
+          <div class="vt-placeholder-label">[ Albert Testimonial ]</div>
+        </div>
+        <div class="vt-info">
+          <div class="vt-name">Albert</div>
+          <div class="vt-role">ER Physician · California · 50% Tax Bracket</div>
+          <div class="vt-quote">"Net worth up 25% (~$450K). 401(k) up 19% YTD. Roth up 40%. Launched a second business."</div>
+        </div>
+      </div>
+
+      <div class="video-tile">
+        <div class="vt-thumb">
+          <div class="vt-play"></div>
+          <div class="vt-placeholder-label">[ Abigail Testimonial ]</div>
+        </div>
+        <div class="vt-info">
+          <div class="vt-name">Abigail</div>
+          <div class="vt-role">Engineer · Homeschool Mom of 3 · High-W-2 Household</div>
+          <div class="vt-quote">"Just under $100K ROI in year one. Now under contract on my first property."</div>
+        </div>
+      </div>
+
+      <div class="video-tile">
+        <div class="vt-thumb">
+          <div class="vt-play"></div>
+          <div class="vt-placeholder-label">[ Shawn Testimonial ]</div>
+        </div>
+        <div class="vt-info">
+          <div class="vt-name">Shawn</div>
+          <div class="vt-role">Entrepreneur · Real Estate, Airbnbs, Crypto, Stocks</div>
+          <div class="vt-quote">"Life changing. The pieces I knew I needed, finally in one place."</div>
+        </div>
+      </div>
+
+      <div class="video-tile">
+        <div class="vt-thumb">
+          <iframe src="https://youtu.be/RphvRaiELn4?si=vJt8xfQtiQt1d9C5" title="Dustin testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="vt-info">
+          <div class="vt-name">Dustin</div>
+          <div class="vt-role">Corporate Sales → 7 Properties · $56K/mo Net</div>
+          <div class="vt-quote">"Signed my first lease 31 days after joining. Quit corporate."</div>
+        </div>
+      </div>
+
+      <div class="video-tile">
+        <div class="vt-thumb">
+          <iframe src="https://www.youtube.com/embed/2T1M3T9YbkM" title="Kiana testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="vt-info">
+          <div class="vt-name">Kiana</div>
+          <div class="vt-role">Ex-JPMorgan Chase · Now Full-Time</div>
+          <div class="vt-quote">"Left finance for this. Two Airbnbs in Scottsdale."</div>
+        </div>
+      </div>
+
+      <div class="video-tile">
+        <div class="vt-thumb">
+          <iframe src="https://www.youtube.com/embed/W_JewQK4LJc" title="Rob testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="vt-info">
+          <div class="vt-name">Rob</div>
+          <div class="vt-role">Marketing Director · Kept the Day Job</div>
+          <div class="vt-quote">"3 properties, $13,500/month, about 2 hours a week."</div>
+        </div>
+      </div>
+
+      <div class="video-tile">
+        <div class="vt-thumb">
+          <iframe src="https://www.youtube.com/embed/DvTfbzphZjo" title="Kirk testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="vt-info">
+          <div class="vt-name">Kirk</div>
+          <div class="vt-role">Full-Time Nurse · 12-Hour Shifts</div>
+          <div class="vt-quote">"$194,000 in revenue in my first 6 months around my shifts."</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <h3>See you on the call.</h3>
+  <p>Show up on time. Bring your partner if you have one. Come ready to be honest about where you actually are.</p>
+  <div class="footer-meta">Legacy Investing Show · 2026</div>
+</footer>
+
+</body>
+</html>
